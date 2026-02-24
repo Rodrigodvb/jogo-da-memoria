@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>Jogo da Memória</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body data-theme="system">
+        <header>
+            <h1>🧠 Jogo da Memória</h1>
+            <div class="controls">
+                <div id="timer">Tempo: 0s</div>
+                <select id="themeSelector">
+                    <option value="system">Sistema</option>
+                    <option value="light">Diurno</option>
+                    <option value="dark">Noturno</option>
+                    <option value="colorblind">Daltônico</option>
+                </select>
+                <button id="restartBtn">Reiniciar</button>
+            </div>
+        </header>
+        <main>
+            <aside>
+                <h2>Cartas Encontradas</h2>
+                <ul id="matchedList"></ul>
+            </aside>
+            <section class="game-board" id="gameBoard"></section>
+        </main>
+
+    <script src="script.js"></script>
+    </body>
+</html>
